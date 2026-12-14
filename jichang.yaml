@@ -156,8 +156,32 @@ rules:
   - RULE-SET,apple_domain,直连
   - DOMAIN-SUFFIX,gitlab.com,🪟 gitlab
   - DOMAIN-SUFFIX,talkatone.com,🪟 talktone
+  # Talkatone 完整域名（a1/relay-sjc-02 信令、cnt 认证、hcaptcha 人机验证、tenor 贴图）
+  - DOMAIN-SUFFIX,talkamobile.com,🪟 talktone
+  - DOMAIN-SUFFIX,tktn.be,🪟 talktone
+  - DOMAIN-SUFFIX,tktn.at,🪟 talktone
+  - DOMAIN-SUFFIX,tktn.me,🪟 talktone
+  - DOMAIN-SUFFIX,hcaptcha.com,🪟 talktone
+  - DOMAIN-SUFFIX,media.tenor.com,🪟 talktone
   - RULE-SET,gitlab,🪟 gitlab
   - RULE-SET,talktone_domain,🪟 talktone
+  # Talkatone XMPP 信令集群（美西/美中/美东）
+  - IP-CIDR,23.19.73.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,72.18.158.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,23.235.228.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,216.172.154.0/24,🪟 talktone,no-resolve
+  # Talkatone 通话/短信专线
+  - IP-CIDR,50.117.27.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,63.251.124.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,69.46.75.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,104.244.53.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,131.153.5.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,131.153.7.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,198.24.160.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,198.24.161.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,198.24.163.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,198.24.183.0/24,🪟 talktone,no-resolve
+  - IP-CIDR,205.164.56.0/24,🪟 talktone,no-resolve
   - RULE-SET,proxylite,🚀 默认代理
   - RULE-SET,ai,🤖 ChatGPT
   - RULE-SET,github_domain,👨🏿‍💻 GitHub
